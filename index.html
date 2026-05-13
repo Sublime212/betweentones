@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BETWEEN TONES</title>
+<meta name="description" content="Four artists. Four films. Four volumes. One world, told in four tones. BETWEEN TONES — a four-volume anthology of music and film by Nelson, Johnny, Igor, and Ary. Vol. I (Grandes Vidas: Nelson) releases June 15, 2026.">
+<meta name="theme-color" content="#0a0a0a">
+<meta property="og:title" content="BETWEEN TONES — A Four-Volume Anthology">
+<meta property="og:description" content="Four artists. Four films. Four volumes. One world, told in four tones.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://betweentones.com">
+<meta property="og:image" content="https://img.youtube.com/vi/YQh_kgFjq1U/maxresdefault.jpg">
+<meta property="og:site_name" content="Between Tones">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="BETWEEN TONES — A Four-Volume Anthology">
+<meta name="twitter:description" content="Four artists. Four films. Four volumes. One world, told in four tones.">
+<meta name="twitter:image" content="https://img.youtube.com/vi/YQh_kgFjq1U/maxresdefault.jpg">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%230a0a0a'/%3E%3Ctext x='50' y='66' text-anchor='middle' font-family='Helvetica,Arial,sans-serif' font-weight='900' font-style='italic' font-size='44' fill='%23ebe6dc' transform='skewX(-9 50 50)'%3EBT%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@300;400;500&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<nav id="siteNav">
+  <a href="/" class="brand-mark" style="text-decoration:none;color:inherit;">BETWEEN&nbsp;TONES</a>
+  <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+  <ul>
+    <li><a href="/">Home</a></li>
+    <li><a href="/archive.html">Archive</a></li>
+    <li><a href="/shop.html">Shop</a></li>
+    <li><a href="#calendar">Calendar</a></li>
+  </ul>
+  <div class="right"><a href="https://instagram.com/btwntns" target="_blank" rel="noopener">@btwntns</a></div>
+</nav>
+
+<section class="hero">
+  <div class="hero-bg-fallback"></div>
+  <div class="hero-bg-video" id="heroBgVideo"></div>
+
+  <div class="hero-meta-tl">Between Tones Collective<br>Est. 2026</div>
+  <div class="hero-meta-tr">Vol. I / IV<br>Grandes Vidas</div>
+  <div class="hero-content">
+    <div class="hero-eyebrow">A Four-Volume Anthology — Music & Film</div>
+    <h1 class="hero-title">BETWEEN&nbsp;TONES</h1>
+    <div class="hero-sub">
+      <div class="release">Vol. I — Grandes Vidas<br>Film · Music · Collectibles<br><strong>15.06.2026</strong></div>
+    </div>
+  </div>
+
+  <button class="hero-audio-toggle muted" id="audioToggle" aria-label="Toggle sound">
+    <svg class="icon-mute" viewBox="0 0 24 24"><path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02zM14 3.23v2.06c2.89.86 5 3.54 5 6.71s-2.11 5.85-5 6.71v2.06c4.01-.91 7-4.49 7-8.77s-2.99-7.86-7-8.77z"/></svg>
+    <svg class="icon-unmute" viewBox="0 0 24 24"><path d="M16.5 12c0-1.77-1.02-3.29-2.5-4.03v2.21l2.45 2.45c.03-.2.05-.41.05-.63zm2.5 0c0 .94-.2 1.82-.54 2.64l1.51 1.51C20.63 14.91 21 13.5 21 12c0-4.28-2.99-7.86-7-8.77v2.06c2.89.86 5 3.54 5 6.71zM4.27 3L3 4.27 7.73 9H3v6h4l5 5v-6.73l4.25 4.25c-.67.52-1.42.93-2.25 1.18v2.06c1.38-.31 2.63-.95 3.69-1.81L19.73 21 21 19.73l-9-9L4.27 3zM12 4L9.91 6.09 12 8.18V4z"/></svg>
+  </button>
+</section>
+
+<section class="volumes" id="volumes">
+  <div class="section-head reveal">
+    <div class="section-num">01 / The Anthology</div>
+    <h2 class="section-title">Grandes Vidas</h2>
+  </div>
+
+  <div class="vol-player reveal">
+
+    <div class="vol-top">
+      <article class="vol-featured" id="volFeatured">
+        <div class="vol-featured-screen" id="volFeaturedScreen"></div>
+        <div class="vol-featured-meta">
+          <h3 class="vol-featured-title" id="volFeaturedTitle">Initiation</h3>
+          <div class="vol-featured-sub" id="volFeaturedSub">Vol. 0</div>
+        </div>
+      </article>
+      <button class="vol-alt" id="volAlt" hidden>
+        <div class="vol-alt-screen" id="volAltScreen"></div>
+        <div class="vol-alt-spine"><span id="volAltSpineTitle">Inbetween</span></div>
+        <div class="vol-alt-label">
+          <span class="vol-alt-tag" id="volAltTag">Vol. 0</span>
+          <span class="vol-alt-title" id="volAltTitle">Inbetween</span>
+        </div>
+      </button>
+    </div>
+
+    <div class="vol-playlist" id="volPlaylist"></div>
+
+    <div class="vol-archive-cta reveal">
+      <div class="cta-eyebrow">More from the four volumes</div>
+      <a href="/archive.html" class="cta-button">Enter The Archive</a>
+      <p class="vol-archive-note">Behind-the-scenes, alternate cuts, full Vol galleries — videos, music, and stills.</p>
+    </div>
+
+  </div>
+</section>
+
+<section class="teaser teaser-shop">
+  <div class="teaser-grid">
+    <div class="teaser-visual">
+      <div class="teaser-product hoodie-bg"></div>
+      <div class="teaser-product tee-bg"></div>
+    </div>
+    <div class="teaser-content reveal">
+      <div class="teaser-eyebrow">Drop I · Vol. I</div>
+      <h2 class="teaser-title">Own A Piece Of Vol. I</h2>
+      <p class="teaser-desc">A capsule from Vol. I — the Logo Hoodie, the Grandes Vidas Tee, and a limited Nelson camera collectible.</p>
+      <a class="teaser-cta" href="/shop.html">Shop Drop I →</a>
+    </div>
+  </div>
+</section>
+
+<section class="music" id="music">
+  <div class="section-head reveal">
+    <div class="section-num">02 / Listen</div>
+    <h2 class="section-title">Music</h2>
+  </div>
+  <div class="spotify-embed reveal">
+    <iframe src="https://open.spotify.com/embed/album/09NwVocfaL4RTHCBjhvGMi?utm_source=generator&theme=0" width="100%" height="380" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" title="Between Tones — Vol. 0 on Spotify"></iframe>
+  </div>
+
+  <div class="music-platforms reveal">
+    <div class="music-cta">
+      <div class="music-cta-eyebrow">On Bandcamp · Direct From Us</div>
+      <a class="music-cta-button" href="https://betweentones.bandcamp.com/album/volume-0-2" target="_blank" rel="noopener">Own The Album</a>
+    </div>
+    <div class="platform-links">
+      <span class="platform-label">Also on</span>
+      <a class="platform-link" href="https://music.apple.com/pt/album/volume-0-single/1883800233" target="_blank" rel="noopener">Apple Music ↗</a>
+      <a class="platform-link" href="https://music.youtube.com/playlist?list=OLAK5uy_llh8WJAt-feeW22Hkw2c4vBaJkDhkl-6A" target="_blank" rel="noopener">YouTube Music ↗</a>
+    </div>
+  </div>
+
+  <div class="see-more reveal"><a href="/archive.html">Full discography in the Archive →</a></div>
+</section>
+
+<section class="calendar" id="calendar">
+  <div class="section-head reveal">
+    <div class="section-num">03 / Calendar</div>
+    <h2 class="section-title">What's Coming</h2>
+  </div>
+  <div class="cal-list reveal">
+    <div class="cal-item active"><div class="cal-date">23 . 03 . 2026</div><div><span class="cal-tag">Release</span></div><div><span class="cal-title">Between Tones Vol. 0 EP</span></div><div class="cal-status live">Live · Now</div></div>
+    <div class="cal-item"><div class="cal-date">15 . 06 . 2026</div><div><span class="cal-tag">Release</span></div><div><span class="cal-title">Between Tones Vol. I Album + Grandes Vidas Vol. I Shortfilm</span></div><div class="cal-status">Upcoming</div></div>
+    <div class="cal-item"><div class="cal-date">21 . 07 . 2026</div><div><span class="cal-tag">Release</span></div><div><span class="cal-title">Between Tones Vol. II Album + Grandes Vidas Vol. II Shortfilm</span></div><div class="cal-status">Upcoming</div></div>
+    <div class="cal-item"><div class="cal-date">—</div><div><span class="cal-tag">Production</span></div><div><span class="cal-title">Between Tones Vol. III Album + Grandes Vidas Vol. III Shortfilm</span></div><div class="cal-status">In Production</div></div>
+  </div>
+</section>
+
+<section class="newsletter" id="newsletter">
+  <div class="newsletter-content">
+    <div class="newsletter-eyebrow">Monthly</div>
+    <h2 class="newsletter-title">Behind The Frame</h2>
+    <p class="newsletter-desc">Session streams you won't find anywhere else. Behind-the-scenes from each shoot. Production stills. Exclusive remixes. Sent only to the list.</p>
+    <form class="newsletter-form" onsubmit="event.preventDefault(); this.querySelector('button').textContent='✓ Joined';">
+      <label for="newsletter-email" class="sr-only">Email address</label>
+      <input id="newsletter-email" type="email" placeholder="your email, please" required>
+      <button type="submit">Subscribe →</button>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-grid">
+    <div>
+      <div class="footer-brand">Between&nbsp;Tones</div>
+      <p class="footer-tag">Between Tones Collective</p>
+    </div>
+    <div class="footer-col"><h4>Project</h4><ul><li><a href="/">Home</a></li><li><a href="/archive.html">Archive</a></li></ul></div>
+    <div class="footer-col"><h4>Listen / Shop</h4><ul><li><a href="/shop.html">Drop I</a></li><li><a href="#calendar">Calendar</a></li></ul></div>
+    <div class="footer-col"><h4>Follow</h4><ul><li><a href="https://instagram.com/btwntns" target="_blank" rel="noopener">Instagram</a></li><li><a href="https://www.youtube.com/@BetweenTonesofficial" target="_blank" rel="noopener">YouTube</a></li><li><a href="https://betweentones.bandcamp.com" target="_blank" rel="noopener">Bandcamp</a></li></ul></div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 Between Tones · All Rights Reserved</span>
+  </div>
+</footer>
+
+<script src="https://www.youtube.com/iframe_api"></script>
+<script>
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      e.target.classList.add('in');
+      observer.unobserve(e.target);
+    }
+  });
+}, { threshold: 0.12, rootMargin: '0px 0px -60px 0px' });
+document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+// ===== HERO BACKGROUND VIDEO — using Vol. 0 =====
+let heroPlayer = null;
+const HERO_VIDEO_ID = 'YQh_kgFjq1U'; // Film I trailer
+
+function onYouTubeIframeAPIReady() {
+  const container = document.getElementById('heroBgVideo');
+  const div = document.createElement('div');
+  div.id = 'heroPlayer';
+  container.appendChild(div);
+
+  heroPlayer = new YT.Player('heroPlayer', {
+    videoId: HERO_VIDEO_ID,
+    playerVars: {
+      autoplay: 1, mute: 1, controls: 0, rel: 0, showinfo: 0,
+      modestbranding: 1, loop: 1, playlist: HERO_VIDEO_ID,
+      playsinline: 1, iv_load_policy: 3, disablekb: 1,
+      vq: 'hd1080', hd: 1,
+    },
+    events: {
+      onReady: (e) => {
+        e.target.mute();
+        e.target.playVideo();
+        try { e.target.setPlaybackQuality('hd1080'); } catch (err) {}
+      },
+      onStateChange: (e) => { if (e.data === YT.PlayerState.ENDED) e.target.playVideo(); }
+    }
+  });
+}
+
+const audioToggle = document.getElementById('audioToggle');
+audioToggle.addEventListener('click', () => {
+  if (!heroPlayer || typeof heroPlayer.isMuted !== 'function') return;
+  if (heroPlayer.isMuted()) {
+    heroPlayer.unMute(); heroPlayer.setVolume(60);
+    audioToggle.classList.remove('muted');
+  } else {
+    heroPlayer.mute();
+    audioToggle.classList.add('muted');
+  }
+});
+
+// ===== VOL PLAYER — featured screen + alt + dynamic playlist (always 4 bottom) =====
+const VOL_ITEMS = [
+  { id: 'v0-initiation', vol: 0, videoId: 'fixztTE1P2Q', tag: 'Vol. 0',   title: 'Initiation', sub: 'Vol. 0',                                          status: '● Live',  thumb: 'https://img.youtube.com/vi/fixztTE1P2Q/maxresdefault.jpg' },
+  { id: 'v0-inbetween',  vol: 0, videoId: 'Y5qBj5ms43s', tag: 'Vol. 0',   title: 'Inbetween',  sub: 'Vol. 0',                                          status: '● Live',  thumb: 'https://img.youtube.com/vi/Y5qBj5ms43s/maxresdefault.jpg' },
+  { id: 'v1',            vol: 1, videoId: null,         tag: 'Vol. I',   title: 'Nelson',     sub: '15 . 06 . 2026',  status: 'Coming',  thumb: null },
+  { id: 'v2',            vol: 2, videoId: null,         tag: 'Vol. II',  title: 'Johnny',     sub: '21 . 07 . 2026',  status: 'Coming',  thumb: null },
+  { id: 'v3',            vol: 3, videoId: null,         tag: 'Vol. III', title: 'Igor',       sub: 'In Production',   status: 'Coming',  thumb: null },
+  { id: 'v4',            vol: 4, videoId: null,         tag: 'Vol. IV',  title: 'Ary',        sub: 'In Production',   status: 'Coming',  thumb: null },
+];
+
+const volTop            = document.querySelector('.vol-top');
+const volFeaturedScreen = document.getElementById('volFeaturedScreen');
+const volFeaturedTitle  = document.getElementById('volFeaturedTitle');
+const volFeaturedSub    = document.getElementById('volFeaturedSub');
+const volAlt            = document.getElementById('volAlt');
+const volAltScreen      = document.getElementById('volAltScreen');
+const volAltTag         = document.getElementById('volAltTag');
+const volAltTitle       = document.getElementById('volAltTitle');
+const volAltSpineTitle  = document.getElementById('volAltSpineTitle');
+const volPlaylist       = document.getElementById('volPlaylist');
+
+let featuredId = 'v0-initiation';
+
+function findItem(id) { return VOL_ITEMS.find(i => i.id === id); }
+
+function setFeaturedScreen(item) {
+  const oldFrame = volFeaturedScreen.querySelector('iframe');
+  if (oldFrame) oldFrame.remove();
+  volFeaturedScreen.classList.toggle('is-empty', !item.videoId);
+  if (item.videoId) {
+    const iframe = document.createElement('iframe');
+    iframe.src = `https://www.youtube.com/embed/${item.videoId}?autoplay=1&mute=1&loop=1&playlist=${item.videoId}&controls=1&rel=0&modestbranding=1&playsinline=1&iv_load_policy=3&vq=hd1080&hd=1&enablejsapi=1`;
+    iframe.title = `Between Tones — ${item.tag} ${item.title}`;
+    iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+    iframe.allowFullscreen = true;
+    iframe.addEventListener('load', () => {
+      // Push HD quality once the player initializes (deprecated API but still respected in most browsers)
+      setTimeout(() => {
+        try {
+          iframe.contentWindow.postMessage(JSON.stringify({event: 'command', func: 'setPlaybackQuality', args: ['hd1080']}), '*');
+        } catch (e) {}
+      }, 1500);
+    });
+    volFeaturedScreen.appendChild(iframe);
+  }
+}
+
+function renderAlt(featured) {
+  if (featured.vol !== 0) {
+    volAlt.hidden = true;
+    volTop.dataset.hasAlt = 'false';
+    return;
+  }
+  // Alt = the OTHER Vol 0 video
+  const alt = VOL_ITEMS.find(i => i.vol === 0 && i.id !== featured.id);
+  if (!alt) { volAlt.hidden = true; volTop.dataset.hasAlt = 'false'; return; }
+  volAlt.hidden = false;
+  volTop.dataset.hasAlt = 'true';
+  volAlt.dataset.targetId = alt.id;
+  volAltTag.textContent = alt.tag;
+  volAltTitle.textContent = alt.title;
+  volAltSpineTitle.textContent = alt.title;
+  if (alt.thumb) {
+    volAltScreen.style.backgroundImage = `linear-gradient(180deg, rgba(10,10,10,0.15), rgba(10,10,10,0.6)), url('${alt.thumb}')`;
+  } else {
+    volAltScreen.style.backgroundImage = '';
+  }
+}
+
+function renderPlaylist(featured) {
+  volPlaylist.innerHTML = '';
+  // Always exactly 4 bottom thumbnails — the Vols NOT currently in the big spot.
+  // If Vol 0 is featured: bottom = Vol I, II, III, IV.
+  // Otherwise: bottom = Vol 0 (the Trailer as default representative) + the 3 other non-featured Vols.
+  let bottomItems;
+  if (featured.vol === 0) {
+    bottomItems = VOL_ITEMS.filter(i => i.vol !== 0);
+  } else {
+    const v0Default = VOL_ITEMS.find(i => i.id === 'v0-initiation');
+    const others   = VOL_ITEMS.filter(i => i.vol !== 0 && i.id !== featured.id);
+    bottomItems = [v0Default, ...others];
+  }
+  bottomItems.forEach(item => {
+    const btn = document.createElement('button');
+    btn.className = 'vol-thumb' + (item.videoId ? '' : ' is-placeholder');
+    btn.dataset.targetId = item.id;
+    const screen = document.createElement('div');
+    screen.className = 'vol-thumb-screen' + (item.videoId ? '' : ' empty');
+    if (item.thumb) {
+      screen.style.backgroundImage = `linear-gradient(180deg, rgba(10,10,10,0.15), rgba(10,10,10,0.65)), url('${item.thumb}')`;
+    }
+    const info = document.createElement('div');
+    info.className = 'vol-thumb-info';
+    info.innerHTML = `<span class="vol-thumb-tag">${item.tag}</span><span class="vol-thumb-title">${item.title}</span>`;
+    btn.append(screen, info);
+    volPlaylist.appendChild(btn);
+  });
+}
+
+function render() {
+  const featured = findItem(featuredId);
+  if (!featured) return;
+  volFeaturedTitle.textContent  = featured.title;
+  volFeaturedSub.textContent    = featured.sub;
+  setFeaturedScreen(featured);
+  renderAlt(featured);
+  renderPlaylist(featured);
+}
+
+function select(id) {
+  featuredId = id;
+  render();
+}
+
+// Delegate clicks for playlist (dynamic) + alt (static)
+volPlaylist.addEventListener('click', (e) => {
+  const btn = e.target.closest('.vol-thumb');
+  if (btn && btn.dataset.targetId) select(btn.dataset.targetId);
+});
+volAlt.addEventListener('click', (e) => {
+  e.preventDefault();
+  if (volAlt.dataset.targetId) select(volAlt.dataset.targetId);
+});
+
+render();
+
+// ===== MOBILE NAV TOGGLE =====
+(() => {
+  const nav = document.getElementById('siteNav');
+  if (!nav) return;
+  const toggle = nav.querySelector('.nav-toggle');
+  const ul = nav.querySelector('ul');
+  if (!toggle || !ul) return;
+  toggle.addEventListener('click', () => {
+    const open = nav.classList.toggle('nav-open');
+    toggle.setAttribute('aria-expanded', open);
+    document.body.style.overflow = open ? 'hidden' : '';
+  });
+  ul.querySelectorAll('a').forEach(a => {
+    a.addEventListener('click', () => {
+      nav.classList.remove('nav-open');
+      toggle.setAttribute('aria-expanded', 'false');
+      document.body.style.overflow = '';
+    });
+  });
+})();
+</script>
+
+</body>
+</html>

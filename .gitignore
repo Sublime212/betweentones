@@ -1,0 +1,41 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+.vscode/
+.idea/
+
+# Backups + local artifacts
+*.bak
+*.old.html
+*.new.html
+index.old.html
+
+# Unused image originals (the kebab-case colorway files are the live ones)
+/images/Hoodie Apricot front.png
+/images/Hoodie Black Front.png
+/images/Hoodie Red front.png
+/images/Hoodie apricot back.png
+/images/Hoodie back coffee.png
+/images/Hoodie black back.png
+/images/Hoodie coffee front.png
+/images/Hoodie red back.png
+/images/Tee black front.png
+/images/Tee white back.png
+/images/Tee white front.png
+/images/tee black back.png
+/images/lookbook-mock.png
+/images/hoodie-front.png
+/images/hoodie-back.png
+/images/tee-front.png
+/images/tee-back.png
+
+# Local dev
+.cache/
+node_modules/
+.env
+.env.local
+
+# Vercel
+.vercel/
